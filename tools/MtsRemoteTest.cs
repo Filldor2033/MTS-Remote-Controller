@@ -34,16 +34,20 @@ internal sealed class MtsRemoteTest : Form
 
         layout.Controls.Add(new Label
         {
-            Text = "Щёлкни мышью по кнопке ниже, затем нажми её на пульте.\nНачни с цифры 1 и громкости. Стрелки проверяй на кольце вокруг OK.",
+            Text = "Выберите кнопку ниже, затем нажмите и отпустите её на пульте. Начните с OK и стрелки вверх.\n" +
+                "Пока окно активно, в журнал попадают и нажатия клавиатуры. Не вводите личные данные.",
             AutoSize = true,
             Margin = new Padding(3, 0, 3, 8)
         });
 
         var buttons = new FlowLayoutPanel { Dock = DockStyle.Fill, AutoSize = true };
         layout.Controls.Add(buttons);
-        foreach (string name in new[] { "1", "Громкость +", "Вверх", "Вниз", "Влево", "Вправо", "OK", "Канал +", "Канал −" })
+        foreach (string name in new[] { "OK", "Вверх", "Вниз", "Влево", "Вправо", "Канал +", "Канал −", "Домой", "1", "Громкость +" })
         {
-            var button = new Button { Text = name, AutoSize = true, MinimumSize = new Size(0, 30) };
+            var button = new Button
+            {
+                Text = name, AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink, MinimumSize = new Size(64, 30)
+            };
             button.Click += delegate
             {
                 buttonUnderTest = button.Text;

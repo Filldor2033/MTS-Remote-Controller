@@ -6,4 +6,5 @@
 *.suo
 *.pdb
 *.exe
+!/tools/MtsRemoteTest.exe
 .env
