@@ -122,16 +122,20 @@ Windows также распознаёт кнопку «Домой» как Brows
 
 ## 📄 Лицензия
 
-MTS Remote Controller распространяется по лицензии [GNU GPL v3](LICENSE).
+<div align="center">
 
-[![Лицензия GNU GPL v3](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](LICENSE)
+Данный проект распространяется под лицензией **GPL-3.0**.
+
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](https://www.gnu.org/licenses/gpl-3.0)
+
+<sub>Неофициальная утилита для пульта МТС.</sub>
+
+</div>
 
 ---
 
-<p align="center">
-  <strong>⭐ Если приложение оказалось полезным, поставьте проекту звёздочку на GitHub!</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <sub>Неофициальная утилита для пульта МТС.</sub>
-</p>
+### ⭐ Если вам понравился проект, поставьте звёздочку на GitHub!
+
+</div>
